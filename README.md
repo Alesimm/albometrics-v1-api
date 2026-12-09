@@ -1,4 +1,6 @@
-# AlboMetrics — Backend API REST
+# AlboMetrics v1 — Idea Inicial (Backend Base)
+
+> **Versión Inicial (v1):** Este repositorio conserva el primer backend MVP de **AlboMetrics**. El desarrollo activo, evolucionado a arquitectura profesional de producción, vive en [`Alesimm/albometrics-api`](https://github.com/Alesimm/albometrics-api).
 
 Backend RESTful de la plataforma deportiva **AlboMetrics (Colo-Colo)**.
 
