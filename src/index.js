@@ -1,4 +1,4 @@
-// archivo principal que levanta el servidor backend de cc analytics.
+// archivo principal que levanta el servidor backend de albometrics.
 // configura express, cors y swagger (/api-docs), inicia sqlite con datos base, expone /api/health y conecta las rutas de la api.
 // al final responde 404 en json para rutas inexistentes y atrapa cualquier error para no devolver html.
 
@@ -33,7 +33,7 @@ app.get("/api/health", (req, res) => {
 
   res.json({
     ok: true,
-    servicio: "CC Analytics API REST",
+    servicio: "AlboMetrics API REST",
     version: "v1",
     baseDeDatos: {
       motor: "SQLite (sql.js)",
@@ -87,7 +87,7 @@ export async function iniciarServidor(puerto = ENV.PORT) {
 
   return new Promise((resolve) => {
     const server = app.listen(puerto, () => {
-      console.log(`Servidor CC Analytics corriendo en http://localhost:${puerto}`);
+      console.log(`Servidor AlboMetrics corriendo en http://localhost:${puerto}`);
       console.log(`Swagger UI disponible en http://localhost:${puerto}/api-docs`);
       resolve(server);
     });

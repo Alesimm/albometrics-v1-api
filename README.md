@@ -1,9 +1,9 @@
-# CC Analytics — Backend API REST
+# AlboMetrics — Backend API REST
 
-Backend RESTful de la plataforma deportiva **CC Analytics (Colo-Colo)** para la asignatura **Desarrollo Fullstack II (Duoc UC)**.
+Backend RESTful de la plataforma deportiva **AlboMetrics (Colo-Colo)**.
 
 ## ¿Para qué sirve?
-Reemplaza los datos simulados en memoria del frontend React (`cc-analytics-react`) por una **API REST real** conectada a una base de datos relacional SQLite (`cc_analytics.db`), con **autenticación por tokens JWT**, **control de permisos por rol (RBAC)** y documentación interactiva en **Swagger UI**.
+Reemplaza los datos simulados en memoria del frontend React (`albometrics-web`) por una **API REST real** conectada a una base de datos relacional SQLite (`cc_analytics.db`), con **autenticación por tokens JWT**, **control de permisos por rol (RBAC)** y documentación interactiva en **Swagger UI**.
 
 ## ¿Qué incluye?
 - **Servidor y Base de Datos:** Node.js + Express + SQLite (`sql.js`) con 7 tablas relacionales (`usuarios`, `jugadores`, `directrices`, `partidos`, `formaciones`, `registros_medicos`, `tickets_soporte`) y carga inicial automática (`seed`).
@@ -39,16 +39,16 @@ Comandos útiles:
 - `npm test` — Corre las 6 pruebas automatizadas sin tocar tu base real.
 - `npm run seed` — Reinicia `cc_analytics.db` con los datos iniciales de fábrica.
 
-### 2. Ejecutarlo junto al Frontend React (`cc-analytics-react`)
+### 2. Ejecutarlo junto al Frontend React (`albometrics-web`)
 Necesitas **2 terminales** abiertas al mismo tiempo:
 1. **Terminal 1 (Backend — puerto `3001`):**
    ```bash
-   cd cc-analytics-backend
+   cd albometrics-api
    npm run dev
    ```
 2. **Terminal 2 (Frontend — puerto `5173`):**
    ```bash
-   cd cc-analytics-react
+   cd albometrics-web
    npm run dev
    ```
 Luego abre `http://localhost:5173` en tu navegador.

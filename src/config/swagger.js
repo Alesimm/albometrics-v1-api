@@ -23,10 +23,10 @@ function bodyJson(ejemplo) {
 export const swaggerSpec = {
   openapi: "3.0.0",
   info: {
-    title: "CC Analytics — API REST (Colo-Colo)",
+    title: "AlboMetrics — API REST (Colo-Colo)",
     version: "1.0.0",
     description:
-      "API RESTful oficial de CC Analytics (Evaluacion Parcial 3 - Duoc UC). " +
+      "API RESTful de AlboMetrics. " +
       "Credenciales de prueba: admin@colocolo.cl / colo2026 (ADMIN), " +
       "tecnico@colocolo.cl / tecnico26 (CUERPO_TECNICO), " +
       "consulta@colocolo.cl / consulta26 (ANALISTA_LECTURA).",

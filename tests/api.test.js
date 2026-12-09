@@ -33,7 +33,7 @@ async function peticion(ruta, metodo = "GET", token = null, body = null) {
   return { status: res.status, datos };
 }
 
-describe("CC Analytics Backend — API REST, JWT, RBAC y Swagger", () => {
+describe("AlboMetrics Backend — API REST, JWT, RBAC y Swagger", () => {
   before(async () => {
     const { iniciarServidor } = await import("../src/index.js");
     server = await iniciarServidor(PUERTO_TEST);

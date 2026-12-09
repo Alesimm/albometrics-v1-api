@@ -1,7 +1,7 @@
 {
-  "name": "cc-analytics-backend",
+  "name": "albometrics-api",
   "version": "1.0.0",
-  "description": "Backend API REST para la plataforma deportiva CC Analytics (Colo-Colo)",
+  "description": "Backend API REST para la plataforma deportiva AlboMetrics (Colo-Colo)",
   "main": "src/index.js",
   "type": "module",
   "scripts": {
